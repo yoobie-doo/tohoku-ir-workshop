@@ -1,0 +1,517 @@
+{
+ "model": "google/gemini-3.8-flash",
+ "created": "2026-12-04",
+ "note": "Real Gemini output for the example questions; shown when a participant's key fails.",
+ "translations": {
+  "friend": {
+   "lzh": [
+    "友",
+    "益者三友",
+    "善友",
+    "朋友",
+    "善知识"
+   ],
+   "ar": [
+    "الصديق",
+    "صاحب",
+    "الأخيار",
+    "المودة",
+    "إخوان الصفا"
+   ],
+   "fa": [
+    "دوست",
+    "یار",
+    "رفیق",
+    "دوست مخلص",
+    "یار شفیق"
+   ],
+   "note": "Selected core ethical and relationship terms for friendship appearing in early Confucian, Buddhist, and classical Persian and Arabic didactic wisdom literature."
+  },
+  "lie": {
+   "lzh": [
+    "信",
+    "諒",
+    "欺",
+    "妄語",
+    "直"
+   ],
+   "ar": [
+    "كذب",
+    "صدق",
+    "مكروه",
+    "كذبة",
+    "خير من"
+   ],
+   "fa": [
+    "دروغ مصلحت‌آمیز",
+    "راست",
+    "دروغ",
+    "فتنه",
+    "به که"
+   ],
+   "note": "Keywords focus on truth, deceit, and Sa'di's famous maxim contrasting the expedient lie with the trouble-causing truth."
+  },
+  "people": {
+   "lzh": [
+    "民可使由之",
+    "不可使知之",
+    "民",
+    "知",
+    "由"
+   ],
+   "ar": [
+    "العامة",
+    "الرعية",
+    "يعلم",
+    "خاصة",
+    "السلطان"
+   ],
+   "fa": [
+    "عوام",
+    "رعیت",
+    "دانستن",
+    "مصلحت",
+    "پادشاه"
+   ],
+   "note": "Focuses on the famous Analects 8.9 dictum on whether the populace can be made to know, alongside classical Arabic and Persian terms for the commoners and governance."
+  }
+ },
+ "gists": {
+  "analects-02-19": {
+   "en": "Confucius explains to Duke Ai how promoting the upright over the crooked secures the people's obedience.",
+   "ja": "孔子が哀公に対し、正直な者を登用して不正な者を退けることで民が服従すると説く。"
+  },
+  "analects-05-08": {
+   "en": "Confucius assesses the practical talents of his disciples while withholding judgment on their ultimate benevolence.",
+   "ja": "孔子が弟子たちの優れた実務能力を認めつつも、「仁」については明言を避ける一節。"
+  },
+  "analects-06-20": {
+   "en": "Confucius defines wisdom as respecting spirits from a distance and benevolence as prioritizing duty over reward.",
+   "ja": "孔子が鬼神を敬して遠ざける「知」と、困難を先にし利益を後にする「仁」を定義する。"
+  },
+  "analects-08-04": {
+   "en": "On his deathbed, Zengzi shares the three crucial physical and verbal attitudes a noble person values.",
+   "ja": "死の床にある曾子が、君子が重視すべき態度・表情・言葉遣いの三原則を遺言として語る。"
+  },
+  "analects-08-09": {
+   "en": "Confucius remarks on the limits of public governance, noting people can follow rules without fully understanding them.",
+   "ja": "民衆には道に従わせることはできても、その理由を深く理解させるのは難しいと述べる。"
+  },
+  "analects-12-07": {
+   "en": "Confucius discusses governance priorities with Zigong, arguing that the people's trust is far more vital than food or weapons.",
+   "ja": "孔子が政治において軍備や食糧よりも民衆の「信」が最優先であると子貢に説く。"
+  },
+  "analects-13-03": {
+   "en": "Confucius insists that rectifying names is the fundamental starting point of state governance despite Zilu's skepticism.",
+   "ja": "政治の基盤として「名を正す」ことの不可欠さを説き、疑問を示す子路を孔子が窘める。"
+  },
+  "analects-16-04": {
+   "en": "Confucius identifies three types of beneficial friendships and contrasts them with three harmful ones.",
+   "ja": "孔子が付き合うべき三種類の有益な友人と、避けるべき三種類の有害な友人を提示する。"
+  },
+  "analects-16-05": {
+   "en": "Confucius categorizes three beneficial sources of enjoyment and contrasts them with three harmful pleasures.",
+   "ja": "孔子が人格を高める三つの有益な楽しみと、身を滅ぼす三つの有害な楽しみを対比する。"
+  },
+  "analects-02-07": {
+   "en": "The verse advises practicing virtues alone like a wild elephant if good companions cannot be found.",
+   "ja": "良き友が得られないなら愚者と交わらず、野象のように一人で善を守るべきと説く。"
+  },
+  "faju-09-07": {
+   "en": "Distinguishing the real from the false brings true benefit, whereas mistaking illusion for truth leads to misguided views and loss.",
+   "ja": "真実と虚偽を正しく見極めることが真の利益をもたらし、それらを混同することは誤った見解を生むと説く。"
+  },
+  "faju-16-07": {
+   "en": "A single day spent diligently cultivating right wisdom surpasses living a hundred years in ignorance and laziness.",
+   "ja": "無知や怠惰のまま百年生きるより、正知を学び精進する一日の方が遥かに価値があると説く。"
+  },
+  "faju-21-06": {
+   "en": "Escaping suffering requires the true path, while delusion, greed, and especially lying lead to ignorance and wrongdoing.",
+   "ja": "迷妄や貪欲、とりわけ虚言が苦悩を生み出すのに対し、生死を離れるには真の道を歩むべきと説く。"
+  },
+  "faju-23-05": {
+   "en": "The Buddha rejoices in overcoming evils, and keeping company with the virtuous rather than fools brings great happiness.",
+   "ja": "迷いを脱した尊者の境地を讃え、愚者を離れて聖者や善き友に親しむ喜びを説く。"
+  },
+  "faju-27-05": {
+   "en": "True ascetics are defined by wisdom and moral restraint, not merely by shaving their heads while harboring worldly desire.",
+   "ja": "剃髪しただけの形骸的な出家ではなく、智慧と慈悲を持ち悪を断つことこそが真の修行者だと説く。"
+  },
+  "gulistan-1-06": {
+   "en": "An unjust king ignores his minister's warnings about tyranny and subsequently loses his kingdom when oppressed subjects join his rivals.",
+   "ja": "臣下の忠告を無視して暴政を敷いた王が、民の支持を失い国を奪われる顛末を語る。"
+  },
+  "gulistan-1-10": {
+   "en": "At a prophet's shrine, Sa'di urges an oppressive king to treat his subjects with compassion, reflecting humanity's mutual interconnectedness.",
+   "ja": "聖廟で圧制的な王に対し、人類は一つの身体のようなものであり民に慈悲を示すべきだと諭す。"
+  },
+  "gulistan-1-16c": {
+   "en": "Sa'di assists an ambitious friend in obtaining a state post, but warns him of the enduring perils of political power.",
+   "ja": "仕官を望む友人を助けて昇進させた後、権力や高位に付きまとう危険について戒める。"
+  },
+  "gulistan-1-32": {
+   "en": "An impostor who falsely claims noble lineage and plagiarizes poetry wins the king's pardon through a witty, self-effacing remark.",
+   "ja": "嘘が露見して処罰されそうになった詐欺師が、機知に富んだ冗談で王を笑わせて放免される。"
+  },
+  "gulistan-7-03": {
+   "en": "A strict tutor convinces a king that royalty requires harsher discipline than commoners because monarchs' actions are scrutinized worldwide.",
+   "ja": "王子の厳格な教育係が、君主たる者は一般の民以上に模範的な言行を求められると王に説く。"
+  },
+  "gulistan-8-09": {
+   "en": "Saʿdī advises keeping secrets even from friends and avoiding excessive cruelty to enemies, as allegiances can unexpectedly reverse.",
+   "ja": "友が敵となり敵が友となる可能性を説き、秘密の漏洩や過度な加害を戒める教訓。"
+  },
+  "gulistan-8-10": {
+   "en": "This counsel warns against underestimating weak enemies who feign friendship, urging their elimination before they grow dangerously powerful.",
+   "ja": "見せかけの友情を示す弱い敵を侮らず、強大化する前に対処すべきと説く戒め。"
+  },
+  "gulistan-8-12": {
+   "en": "A brief aphorism advising wise people to cut ties with any friend who associates with their enemies.",
+   "ja": "自分の敵と親しく交わるような友人とは縁を切るべきだと説く格言。"
+  },
+  "gulistan-8-28": {
+   "en": "A reminder that those who fail to do good while capable will find no helpers when adversity strikes.",
+   "ja": "力があるうちに善行を行わない者は、逆境に陥った際に誰の助けも得られないと説く。"
+  },
+  "gulistan-8-32": {
+   "en": "A warning that arguing with wiser individuals to display intelligence only succeeds in exposing one's own ignorance.",
+   "ja": "賢者と論争して知性を誇示しようとする者は、かえって自身の無知を露呈するという戒め。"
+  },
+  "gulistan-8-69": {
+   "en": "An admonition against interrupting others to appear knowledgeable, advising wise people to speak only when asked.",
+   "ja": "知識を誇示しようと他人の言葉を遮る愚かさを戒め、問われた時にのみ語るよう促す訓戒。"
+  },
+  "gulistan-8-70": {
+   "en": "Recalling a sheikh's delicate tact, this passage counsels measuring one's words carefully and prioritizing truthfulness over deceitful convenience.",
+   "ja": "師の繊細な配慮を回想し、発言を慎重に吟味することや嘘より真実を重んじる美徳を説く。"
+  },
+  "gulistan-8-71": {
+   "en": "A reflection on how lying leaves lasting scars, destroying trust so thoroughly that even future truths are disbelieved.",
+   "ja": "嘘は消えない傷痕を残し、一度でも嘘つきと見なされると真実を語っても信用されないと説く。"
+  },
+  "gulistan-8-77": {
+   "en": "A warning that ignoring worldly discipline and wise counsel leads inevitably to severe punishment in the hereafter.",
+   "ja": "現世での戒めや賢者の助言に耳を傾けない者は、来世の激しい懲罰に直面するという警告。"
+  },
+  "gulistan-8-82": {
+   "en": "A reflection noting that God sees faults and conceals them, whereas neighbors notice nothing yet constantly complain and gossip.",
+   "ja": "神は欠点を見ても覆い隠してくださるが、隣人は見てもいないのに騒ぎ立てるという風刺。"
+  },
+  "gulistan-8-89": {
+   "en": "A biting satirical couplet on how easily corrupt judges are swayed by sweet bribes to rule favorably.",
+   "ja": "甘い賄賂によって容易に買収され、有利な判決を下す腐敗した裁判官を痛烈に皮肉った警句。"
+  },
+  "kalila-01-024": {
+   "en": "An overview outlining the four distinct purposes of the book, ranging from youthful entertainment to philosophical wisdom.",
+   "ja": "若者の娯楽から哲学的叡智に至るまで、本書が持つ四つの明確な目的を概説する。"
+  },
+  "kalila-02-001": {
+   "en": "A reflection on intellect as a latent gift cultivated through learning and experience, bringing worldly success and salvation.",
+   "ja": "知性は教育と経験によって開花し、現世の成功と来世の救済をもたらす潜伏した資質であると論じる。"
+  },
+  "kalila-02-007": {
+   "en": "A speaker praises a guest's discretion and patience, outlining the eight essential virtues that demonstrate true intellect.",
+   "ja": "客人の分別と忍耐を称賛しつつ、真の知性を証明する八つの必須の美徳について解説する。"
+  },
+  "kalila-03-010": {
+   "en": "A seeker chooses an upright path universally endorsed by all faiths, avoiding moral sins and pursuing enduring virtue.",
+   "ja": "あらゆる宗教に共通する高潔な道を自ら選び、罪を避けて普遍的な善行を追求した心情を語る。"
+  },
+  "kalila-03-021": {
+   "en": "A lament over moral decline, noting how deception and wickedness flourish even under a remarkably virtuous ruler.",
+   "ja": "優れた名君の治世下にあっても、真実が薄れ悪がはびこる世の道徳的退廃を嘆く。"
+  },
+  "kalila-04-011": {
+   "en": "A speaker warns against evil companions and seeks counsel from trusted allies, noting animals naturally avoid self-destruction.",
+   "ja": "悪友の危険性を警告し、自滅を避ける動物の本能を引き合いに出して信頼できる仲間へ助言を求める。"
+  },
+  "kalila-06-006": {
+   "en": "A defendant urges the king not to act hastily on suspicion, professing complete loyalty despite accepting inevitable death.",
+   "ja": "疑惑だけで性急に処断しないよう王に求めつつ、自らの絶対的な忠誠と死への覚悟を表明する。"
+  },
+  "kalila-06-011": {
+   "en": "Kalila rebukes the imprisoned Dimna for his arrogance, while an unseen captive overhears Dimna admitting his guilt.",
+   "ja": "投獄されたディムナの慢心をカリラが叱責し、ディムナが罪を認める密談を別の囚人に盗み聞きされる。"
+  },
+  "kalila-11-001": {
+   "en": "A philosopher explains to the king how shifting alliances allow a wise person to survive surrounded by enemies.",
+   "ja": "敵に包囲された者が生き残るため、状況に応じて敵と和解する知恵と友情の流動性を説く。"
+  },
+  "kalila-11-007": {
+   "en": "A plea for reconciliation and forgiveness prompts a rat to distinguish between genuinely willing friends and untrustworthy, circumstantial allies.",
+   "ja": "和解と許しを求める訴えに対し、ネズミは心からの友人と利害による信用ならない味方の違いを説く。"
+  }
+ },
+ "judgments": {
+  "friend": {
+   "analects-16-04": {
+    "id": "analects-16-04",
+    "relevant": true,
+    "reason_en": "Confucius discusses the qualities of beneficial friends (upright, sincere, knowledgeable) versus harmful friends.",
+    "reason_ja": "孔子が有益な友の特質（直言、誠実、博学）と有害な友について論じている。"
+   },
+   "gulistan-8-10": {
+    "id": "gulistan-8-10",
+    "relevant": false,
+    "reason_en": "The passage warns against underestimating a weak enemy who pretends to be a friend.",
+    "reason_ja": "友人を装う弱い敵を侮るなと警告する内容である。"
+   },
+   "kalila-11-001": {
+    "id": "kalila-11-001",
+    "relevant": false,
+    "reason_en": "The passage discusses political pragmatism and how friendship and enmity shift depending on circumstances.",
+    "reason_ja": "状況に応じて友情や敵対関係がどのように変化するかという政治的プラグマティズムを論じている。"
+   },
+   "gulistan-8-82": {
+    "id": "gulistan-8-82",
+    "relevant": false,
+    "reason_en": "The passage is about God concealing faults while neighbors complain; it has nothing to do with friendship.",
+    "reason_ja": "神は過ちを隠してくださるが隣人は騒ぎ立てるという内容で、真の友人とは関係がない。"
+   },
+   "gulistan-8-09": {
+    "id": "gulistan-8-09",
+    "relevant": false,
+    "reason_en": "The passage warns against revealing secrets even to sincere friends, rather than discussing what makes a true friend.",
+    "reason_ja": "親しい友人であっても秘密を明かすべきではないと警告する内容で、真の友人の条件を論じるものではない。"
+   },
+   "kalila-11-007": {
+    "id": "kalila-11-007",
+    "relevant": true,
+    "reason_en": "The passage discusses loyalty, noble character in a friend, and distinguishes between a willing/sincere friend and a friend of necessity.",
+    "reason_ja": "誠意ある友人（自発的な友人）と便宜上の友人の違いや、高潔な友人の忠義について論じている。"
+   },
+   "analects-16-05": {
+    "id": "analects-16-05",
+    "relevant": false,
+    "reason_en": "The passage discusses three types of beneficial and harmful pleasures (including delighting in having many worthy friends), but not the nature of a true friend.",
+    "reason_ja": "三益の楽しみ（多くの優れた友を持つ楽しみを含む）と三損の楽しみを論じているが、真の友人の資質を論じたものではない。"
+   },
+   "faju-23-05": {
+    "id": "faju-23-05",
+    "relevant": false,
+    "reason_en": "The passage is about the joy of seeing the holy, departing from foolish people, and practicing good alone.",
+    "reason_ja": "聖者に見えることや愚者から離れることの喜びについて述べており、真の友人の資質についての言及ではない。"
+   },
+   "kalila-03-010": {
+    "id": "kalila-03-010",
+    "relevant": false,
+    "reason_en": "The passage reflects on personal righteousness, avoiding sins, and keeping company with the good metaphorically or generally.",
+    "reason_ja": "自身の高潔さや罪を避けること、徳を最善の友と見なす比喩について述べており、真の友人そのものの定義ではない。"
+   },
+   "gulistan-8-12": {
+    "id": "gulistan-8-12",
+    "relevant": true,
+    "reason_en": "The passage touches on the boundaries and expectations of true friendship, specifically advising to abandon a friend who keeps company with your enemies.",
+    "reason_ja": "自分の敵と付き合う友人を断ち切るべきだと説き、真の友人の忠誠のあり方について言及している。"
+   },
+   "faju-02-07": {
+    "id": "faju-02-07",
+    "relevant": true,
+    "reason_en": "Discusses companionship, good friends (善友), and preferring solitude over associating with the foolish.",
+    "reason_ja": "善友（良き友）について、愚者と交わるくらいなら独りで善を守るべきだと説いている。"
+   },
+   "gulistan-1-10": {
+    "id": "gulistan-1-10",
+    "relevant": false,
+    "reason_en": "Focuses on rulership, justice toward subjects, and human empathy, rather than friendship.",
+    "reason_ja": "臣民への公正な統治や人間の共感・連帯に関する逸話であり、友情については扱っていない。"
+   },
+   "kalila-02-007": {
+    "id": "kalila-02-007",
+    "relevant": true,
+    "reason_en": "Lists qualities such as keeping secrets, wisdom, and patience that make someone worthy of brotherhood and true friendship.",
+    "reason_ja": "秘密を守ることや知恵、忍耐など、真の友情や兄弟のような絆を結ぶに値する資質を述べている。"
+   },
+   "gulistan-1-16c": {
+    "id": "gulistan-1-16c",
+    "relevant": true,
+    "reason_en": "Explicitly defines a true friend as one who helps in distress and hardship rather than merely enjoying times of prosperity.",
+    "reason_ja": "繁栄の時だけでなく、苦難や困窮の時にこそ手を取り助けてくれる存在が真の友であると明言している。"
+   },
+   "kalila-04-011": {
+    "id": "kalila-04-011",
+    "relevant": true,
+    "reason_en": "Warns against evil companions and emphasizes the necessity of reliable allies/confidants to avoid ruin and isolation.",
+    "reason_ja": "悪友との交わりの危険性を説き、信頼できる仲間や秘密を共有できる存在の大切さについて述べている。"
+   }
+  },
+  "lie": {
+   "faju-21-06": {
+    "id": "faju-21-06",
+    "relevant": false,
+    "reason_en": "This passage mentions false speech (妄語) along with greed and ignorance hindering enlightenment, but does not address whether lying can ever be better than the truth.",
+    "reason_ja": "この一節は悟りを妨げるものとして妄語などに言及していますが、嘘が真実より優れている場合があるかについては述べていません。"
+   },
+   "gulistan-8-28": {
+    "id": "gulistan-8-28",
+    "relevant": false,
+    "reason_en": "This passage is about doing good deeds while one is capable and does not discuss lying or truth.",
+    "reason_ja": "この一節は能力があるうちに善行を行うことについて述べており、嘘や真実については触れていません。"
+   },
+   "kalila-02-001": {
+    "id": "kalila-02-001",
+    "relevant": false,
+    "reason_en": "This passage discusses intellect (aql) and its importance, with no mention of truth versus lies.",
+    "reason_ja": "この一節は理性（知性）とその重要性について論じており、真実と嘘の比較には言及していません。"
+   },
+   "gulistan-8-71": {
+    "id": "gulistan-8-71",
+    "relevant": true,
+    "reason_en": "This passage directly discusses lying and truth, arguing that a lie leaves a lasting wound and ruins trust, whereas truthfulness is forgivingly received.",
+    "reason_ja": "この一節は嘘と真実について直接論じており、嘘は傷跡を残し信用を失わせるのに対し、誠実であれば過ちも許されると説いています。"
+   },
+   "faju-27-05": {
+    "id": "faju-27-05",
+    "relevant": false,
+    "reason_en": "This passage discusses what truly makes a renunciant (shramana) rather than outward appearance, mentioning false speech merely as a fault.",
+    "reason_ja": "この一節は外見ではなく内面が真の修行者を形作ることを説いており、妄語は単なる過ちの一つとして触れられているだけです。"
+   },
+   "kalila-06-006": {
+    "id": "kalila-06-006",
+    "relevant": true,
+    "reason_en": "This passage mentions the wise saying about believing what ought to be disbelieved and disbelieving what ought to be believed, touching on contexts of truth, falsehood, and judgment.",
+    "reason_ja": "この一節は、否定すべきことを肯定し、肯定すべきことを否定する愚かさについて言及し、真実や虚偽の判断に関わる文脈を扱っています。"
+   },
+   "kalila-06-011": {
+    "id": "kalila-06-011",
+    "relevant": false,
+    "reason_en": "This passage deals with admitting wrongdoing and punishment in this life versus the next, without addressing the question of whether a lie can be better than the truth.",
+    "reason_ja": "この一節は罪の自認や現世と来世での罰について述べており、嘘が真実より良いことがあるかという問題には答えていません。"
+   },
+   "gulistan-8-70": {
+    "id": "gulistan-8-70",
+    "relevant": true,
+    "reason_en": "This passage explicitly weighs truth and lies, concluding that telling the truth and remaining captive is better than escaping imprisonment through a lie.",
+    "reason_ja": "この一節は、嘘によって囚われから逃れるよりも真実を語って捕らわれの身である方が勝ると述べ、真実と嘘の優劣を直接論じています。"
+   },
+   "gulistan-1-32": {
+    "id": "gulistan-1-32",
+    "relevant": true,
+    "reason_en": "This story features an imposter caught in lies whose witty ultimate admission of truth pleases the king, directly engaging with the theme of deceit and truth-telling.",
+    "reason_ja": "この説話は嘘を重ねた詐欺師が最後に語った機知に富んだ真実が王を喜ばせる場面を描いており、嘘と真実のテーマに直接関わっています。"
+   },
+   "gulistan-8-69": {
+    "id": "gulistan-8-69",
+    "relevant": false,
+    "reason_en": "This passage discusses when to speak and the fault of interrupting others, rather than the moral value of lying versus truth.",
+    "reason_ja": "この一節は発言すべきタイミングや他人の話を遮ることの愚かさについて述べており、嘘と真実の倫理的価値については述べていません。"
+   },
+   "faju-16-07": {
+    "id": "faju-16-07",
+    "relevant": false,
+    "reason_en": "The passage discusses wisdom and diligence versus living long in ignorance and deceit, but does not address whether lying can be better than the truth.",
+    "reason_ja": "この一節は無知や怠惰よりも智慧や精進を重んじることを説いており、嘘が真実より優れている場合があるかという問いには答えていない。"
+   },
+   "faju-09-07": {
+    "id": "faju-09-07",
+    "relevant": true,
+    "reason_en": "The passage directly addresses the distinction between truth and falsehood, asserting that mistaking the false for true brings no benefit, thus relevant to whether a lie is ever better.",
+    "reason_ja": "真実と偽りの区別について直接言及し、偽りを真実と見なすことは利益をもたらさないと述べており、嘘が真実より良いことがあるかという問いに関連している。"
+   },
+   "analects-13-03": {
+    "id": "analects-13-03",
+    "relevant": false,
+    "reason_en": "The passage discusses the rectification of names and integrity in speech for governance, without addressing whether a lie is ever preferable to the truth.",
+    "reason_ja": "政治における「正名（名を正すこと）」と発言への慎重さを説いたものであり、嘘が真実より望ましい場合があるかという問題には触れていない。"
+   },
+   "analects-08-04": {
+    "id": "analects-08-04",
+    "relevant": false,
+    "reason_en": "The passage focuses on the proper conduct, demeanor, and trustworthiness of a gentleman near death, but does not evaluate lying versus telling the truth.",
+    "reason_ja": "臨終の際の君子の身構えや信愛について述べているが、嘘と真実の是非や比較については扱っていない。"
+   }
+  },
+  "people": {
+   "analects-08-09": {
+    "id": "analects-08-09",
+    "relevant": true,
+    "reason_en": "This famous passage directly addresses the question, stating that the common people may be made to follow a path, but cannot/should not be made to understand the reasons why.",
+    "reason_ja": "この有名な一節は、民衆には従わせることはできても、その理由を理解させることはできない（あるいは知らせるべきではない）と述べ、問いに直接答えています。"
+   },
+   "gulistan-8-69": {
+    "id": "gulistan-8-69",
+    "relevant": false,
+    "reason_en": "This passage advises people not to speak out of turn or interrupt others merely to display their knowledge, which is irrelevant to whether common people should know reasons.",
+    "reason_ja": "この一節は、知識をひけらかすために他人の話を遮ったり出しゃばったりしないよう戒めているだけで、民衆に理由を伝えるべきか否かには無関係です。"
+   },
+   "kalila-01-024": {
+    "id": "kalila-01-024",
+    "relevant": true,
+    "reason_en": "This passage outlines the levels of meaning in the book, contrasting the superficial stories intended for the general public/youth/kings with the deeper philosophical truth intended only for the philosopher.",
+    "reason_ja": "この一節は書物の4つの目的を論じており、一般民衆や若者向けの表層的な物語と、哲学者のみに限定される深遠な真理（第四の究極の目的）を対比させています。"
+   },
+   "gulistan-8-77": {
+    "id": "gulistan-8-77",
+    "relevant": false,
+    "reason_en": "This passage discusses learning from earthly discipline versus divine punishment in the afterlife, which is unrelated to informing the common people.",
+    "reason_ja": "この一節は、現世の訓戒に従わない者は来世の懲罰を受けるという教訓を説いており、民衆に理由を伝えるべきかという問いとは無関係です。"
+   },
+   "gulistan-1-06": {
+    "id": "gulistan-1-06",
+    "relevant": false,
+    "reason_en": "This story emphasizes the importance of a king ruling with justice and generosity rather than oppression, but does not discuss explaining reasons to commoners.",
+    "reason_ja": "この説話は王が圧政を行わず公正と慈悲をもって治めることの重要性を説いていますが、民衆に理由を説明すべきかという点には触れていません。"
+   },
+   "gulistan-8-32": {
+    "id": "gulistan-8-32",
+    "relevant": false,
+    "reason_en": "This passage advises against arguing with someone wiser than oneself to avoid looking foolish, which is irrelevant to the question.",
+    "reason_ja": "この一節は、自分より賢い相手と議論して愚かさを露呈しないよう戒めているものであり、問いとは無関係です。"
+   },
+   "analects-05-08": {
+    "id": "analects-05-08",
+    "relevant": false,
+    "reason_en": "This passage discusses the specific abilities of Confucius's disciples (Zilu, Ran Qiu, and Gongxi Chi) rather than whether the common people should understand reasons.",
+    "reason_ja": "この一節は孔子の弟子たち（子路、冉求、公西赤）の個々の才能を評価したものであり、民衆に理由を知らせるべきか否かについては触れていません。"
+   },
+   "gulistan-8-89": {
+    "id": "gulistan-8-89",
+    "relevant": false,
+    "reason_en": "This passage is a cynical aphorism about the corruption of judges taking bribes, completely unrelated to the topic.",
+    "reason_ja": "この一節は賄賂を受け取る裁判官の腐敗に関する風刺的な格言であり、トピックとは全く無関係です。"
+   },
+   "kalila-03-021": {
+    "id": "kalila-03-021",
+    "relevant": false,
+    "reason_en": "This passage laments the moral decline of the times and the decay of truth and understanding, but does not address whether the common people should be informed of reasons.",
+    "reason_ja": "この一節は時代の道徳的衰退や真実の喪失を嘆くものですが、民衆に理由を説明すべきかどうかについては論じていません。"
+   },
+   "gulistan-8-28": {
+    "id": "gulistan-8-28",
+    "relevant": false,
+    "reason_en": "This passage warns that those who do not act kindly when able will suffer in times of weakness, which is unrelated to the question.",
+    "reason_ja": "この一節は力のある時に善行をしない者は衰えた時に苦しむと警告するもので、問いとは無関係です。"
+   },
+   "analects-12-07": {
+    "id": "analects-12-07",
+    "relevant": false,
+    "reason_en": "The passage discusses trust between the people and ruler, but does not address whether the people should be informed of reasons.",
+    "reason_ja": "この一節は民と統治者の間の信頼について論じているが、民に理由を告げるべきかどうかには言及していない。"
+   },
+   "gulistan-7-03": {
+    "id": "gulistan-7-03",
+    "relevant": false,
+    "reason_en": "The story explains why a prince is disciplined more strictly than commoners, rather than addressing whether commoners should be told reasons for things.",
+    "reason_ja": "この話は王子が平民よりも厳しく躾けられる理由を説明するものであり、庶民に理由を説明すべきかどうかを論じたものではない。"
+   },
+   "analects-06-20": {
+    "id": "analects-06-20",
+    "relevant": false,
+    "reason_en": "The passage defines wisdom and benevolence, focusing on duty towards the people and spirits, but not on explaining reasons to the common people.",
+    "reason_ja": "この一節は知と仁について定義し、民の義に務めることなどに触れているが、民に理由を告げるべきかについては扱っていない。"
+   },
+   "analects-02-19": {
+    "id": "analects-02-19",
+    "relevant": false,
+    "reason_en": "The passage discusses how to make the people submit through righteous governance, not whether they should be told the reasons behind actions.",
+    "reason_ja": "この一節は正しい者を登用して民を服従させる方法を論じており、民に理由を説明すべきかどうかについては論じていない。"
+   },
+   "analects-13-03": {
+    "id": "analects-13-03",
+    "relevant": false,
+    "reason_en": "The passage addresses the rectification of names and orderly governance, but does not specifically discuss whether common people should be informed of reasons.",
+    "reason_ja": "この一節は正名論と秩序ある統治について論じているが、庶民に理由を告げるべきかどうかについては具体的に論じていない。"
+   }
+  }
+ }
+}
