@@ -113,10 +113,6 @@
    "en": "Confucius categorizes three beneficial sources of enjoyment and contrasts them with three harmful pleasures.",
    "ja": "孔子が人格を高める三つの有益な楽しみと、身を滅ぼす三つの有害な楽しみを対比する。"
   },
-  "analects-02-07": {
-   "en": "The verse advises practicing virtues alone like a wild elephant if good companions cannot be found.",
-   "ja": "良き友が得られないなら愚者と交わらず、野象のように一人で善を守るべきと説く。"
-  },
   "faju-09-07": {
    "en": "Distinguishing the real from the false brings true benefit, whereas mistaking illusion for truth leads to misguided views and loss.",
    "ja": "真実と虚偽を正しく見極めることが真の利益をもたらし、それらを混同することは誤った見解を生むと説く。"
@@ -240,6 +236,10 @@
   "kalila-11-007": {
    "en": "A plea for reconciliation and forgiveness prompts a rat to distinguish between genuinely willing friends and untrustworthy, circumstantial allies.",
    "ja": "和解と許しを求める訴えに対し、ネズミは心からの友人と利害による信用ならない味方の違いを説く。"
+  },
+  "faju-02-07": {
+   "en": "The verse advises practicing virtues alone like a wild elephant if good companions cannot be found.",
+   "ja": "良き友が得られないなら愚者と交わらず、野象のように一人で善を守るべきと説く。"
   }
  },
  "judgments": {

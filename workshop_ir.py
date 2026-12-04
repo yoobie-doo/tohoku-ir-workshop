@@ -263,16 +263,33 @@ including synonyms. Return only JSON:
 
 PROMPT_GIST = """For each passage, write a one-sentence gist (at most 25 words) in English and in
 Japanese. This is a gist to help someone decide whether to read the passage, not a translation.
-Return only JSON: {"gists": [{"id": "...", "en": "...", "ja": "..."}]}"""
+Each passage is numbered [1], [2], …; give that number as "n".
+Return only JSON: {"gists": [{"n": 1, "en": "...", "ja": "..."}]}"""
 
 PROMPT_JUDGE = """You judge search results. For each passage, decide whether it is relevant to the
 question (it addresses the question's topic, even indirectly). Give a one-line reason in English
-and in Japanese. Return only JSON:
-{"judgments": [{"id": "...", "relevant": true, "reason_en": "...", "reason_ja": "..."}]}"""
+and in Japanese. Each passage is numbered [1], [2], …; give that number as "n". Return only JSON:
+{"judgments": [{"n": 1, "relevant": true, "reason_en": "...", "reason_ja": "..."}]}"""
 
 
 def _passages_block(ids: list[str]) -> str:
-    return "\n\n".join(f"[{i}] ({S.by_id[i]['source_title']})\n{S.by_id[i]['text']}" for i in ids)
+    # Numbered, not labelled with passage IDs: a model copying IDs can swap similar ones
+    # (faju-02-07 came back as analects-02-07), which would attach a gist to the wrong card.
+    return "\n\n".join(f"[{n}] ({S.by_id[i]['source_title']})\n{S.by_id[i]['text']}"
+                       for n, i in enumerate(ids, 1))
+
+
+def _by_number(items: list, ids: list[str]) -> dict[str, dict]:
+    """Map the model's answers back to the passages asked about, by their number."""
+    out = {}
+    for item in items if isinstance(items, list) else []:
+        try:
+            n = int(str(item.get("n", "")).strip("[] "))
+        except (ValueError, AttributeError):
+            continue
+        if 1 <= n <= len(ids) and ids[n - 1] not in out:
+            out[ids[n - 1]] = {**item, "id": ids[n - 1]}
+    return out
 
 
 def llm_translate(query: str) -> dict:
@@ -281,12 +298,12 @@ def llm_translate(query: str) -> dict:
 
 def llm_gists(ids: list[str]) -> dict[str, dict]:
     out = llm_json(PROMPT_GIST, _passages_block(ids), max_tokens=4000)
-    return {g["id"]: g for g in out.get("gists", []) if g.get("id") in S.by_id}
+    return _by_number(out.get("gists", []), ids)
 
 
 def llm_judge(query: str, ids: list[str]) -> dict[str, dict]:
     out = llm_json(PROMPT_JUDGE, f"Question: {query}\n\nPassages:\n\n{_passages_block(ids)}", max_tokens=4000)
-    return {j["id"]: j for j in out.get("judgments", []) if j.get("id") in S.by_id}
+    return _by_number(out.get("judgments", []), ids)
 
 
 def query_id(query: str | None) -> str | None:
