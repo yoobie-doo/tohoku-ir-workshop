@@ -1,0 +1,11 @@
+.cache/
+__pycache__/
+*.pyc
+reading_basket.*
+.venv/
+# private: not for the public repo
+*.pptx
+*.pdf
+notes.txt
+test.ipynb
+design.md
