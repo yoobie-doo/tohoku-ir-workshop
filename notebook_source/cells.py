@@ -175,7 +175,7 @@ wir.show_source(wir.rocchio)
 
 STEP8 = r'''#@title ⟦step8.run_title⟧ { display-mode: "form" }
 ⟦var.keep⟧ = ""  #@param {type:"string"}
-⟦var.save_to_drive⟧ = False  #@param {type:"boolean"}
+⟦var.save_to_drive⟧ = True  #@param {type:"boolean"}
 # ⟦step8.run_comment⟧
 wir.step8_basket(⟦var.keep⟧, ⟦var.save_to_drive⟧)
 '''

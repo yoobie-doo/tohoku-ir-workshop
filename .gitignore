@@ -9,3 +9,6 @@ reading_basket.*
 notes.txt
 test.ipynb
 design.md
+
+# example output to send to collaborators, not for the repo
+for_collaborator/
